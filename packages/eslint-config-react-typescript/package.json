@@ -77,7 +77,7 @@
   "devDependencies": {
     "@next/eslint-plugin-next": "^16.4.6",
     "@types/node": "^26",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "eslint": "^10",
     "eslint-plugin-react": "^7",
     "eslint-plugin-react-dom": "^5",
