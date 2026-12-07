@@ -54,7 +54,7 @@
   },
   "peerDependencies": {
     "chrome-launcher": "^1.2.2",
-    "lighthouse": "^13.5.0"
+    "lighthouse": "^13.7.0"
   },
   "peerDependenciesMeta": {
     "chrome-launcher": { "optional": true },
@@ -63,7 +63,7 @@
   "devDependencies": {
     "@types/node": "^26",
     "chrome-launcher": "^1.2.2",
-    "lighthouse": "^13.5.0",
+    "lighthouse": "^13.7.0",
     "typescript": "^5",
     "vitest": "^5"
   }
