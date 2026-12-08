@@ -305,8 +305,8 @@ importers:
   packages/openapi-utils:
     devDependencies:
       '@hono/swagger-ui':
-        specifier: ^0.6.2
-        version: 0.6.2(hono@4.13.23)
+        specifier: ^0.6.3
+        version: 0.6.3(hono@4.13.23)
       '@hono/zod-openapi':
         specifier: ^1.2.2
         version: 1.6.3(hono@4.13.23)(zod@4.6.7)
@@ -864,8 +864,8 @@ packages:
   '@formatjs/icu-skeleton-parser@2.1.13':
     resolution: {integrity: sha512-IdAJ9NrHn7AF0zqncD9UpxQozTYyJtbwwrZnJMEKVxTcOOXtVkUb2XYTpNOGTAv58NCsk0rjRB9G+i2SvBmGAQ==}
 
-  '@hono/swagger-ui@0.6.2':
-    resolution: {integrity: sha512-EDLlBS+LwpAhhh5K45YH85Yyk9GJuD2E7rKdjTZsBObksXaBz+8jPsen5XZqOS9unw6H1CDq0LKzp0c51K6lsA==}
+  '@hono/swagger-ui@0.6.3':
+    resolution: {integrity: sha512-shRXUV9E71kIdjF8+1xK/ocPrHNngy+mLA7ZlKmZ0wJxPeA2Lv60z1iIlV8fjJgz4qVtZty/Dzh5DolhmG//JA==}
     peerDependencies:
       hono: '>=4.0.0'
 
@@ -4235,7 +4235,7 @@ snapshots:
 
   '@formatjs/icu-skeleton-parser@2.1.13': {}
 
-  '@hono/swagger-ui@0.6.2(hono@4.13.23)':
+  '@hono/swagger-ui@0.6.3(hono@4.13.23)':
     dependencies:
       hono: 4.13.23
 
