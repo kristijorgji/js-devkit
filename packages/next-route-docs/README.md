@@ -70,7 +70,8 @@ Add scripts:
 | `localeParam` | `locale` | Dynamic segment name, e.g. `/[locale]/posts` |
 | `resolveRouteName` | `() => null` | Map `page.tsx` path to a logical name |
 | `resolveLocalizedPath` | `() => null` | Per-locale public path |
-| `resolveAuth` / `resolveIndexable` / `describe` | no-ops | App-specific columns |
+| `resolveAuth` / `describe` | no-ops | App-specific columns |
+| `resolveIndexable` | `() => null` | `yes` / `no` / `per-url` (or boolean); catalog prints Yes / No / Per URL |
 | `ignorePublicPaths` | `[]` | Globs skipped under `public/` |
 | `formatMarkdown` | identity | Optional markdownlint / prettier pass |
 | `adapter` | `auto` | `next15` or `next16` |

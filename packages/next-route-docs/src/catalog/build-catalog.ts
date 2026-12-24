@@ -1,4 +1,8 @@
-import type { ResolvedRouteDocsConfig } from '../config/types.js';
+import {
+    ROUTE_INDEXABLE_LABELS,
+    normalizeRouteIndexable,
+    type ResolvedRouteDocsConfig,
+} from '../config/types.js';
 import { discoverAppPages } from '../discover/discover-app-pages.js';
 import { discoverInfraRoutes } from '../discover/discover-infra-routes.js';
 import { formatInfraRendering, formatPageRendering } from '../parse/parse-route-source.js';
@@ -40,7 +44,7 @@ export function buildRouteCatalog(config: ResolvedRouteDocsConfig): RouteCatalog
         const key = routeName ?? page.sourcePath;
         const description = config.describe(key);
         const auth = description?.auth ?? config.resolveAuth(page) ?? 'Public';
-        const indexable =
+        const raw =
             description?.indexable !== undefined
                 ? description.indexable
                 : (config.resolveIndexable(page) ?? defaultIndexable(page));
@@ -58,7 +62,7 @@ export function buildRouteCatalog(config: ResolvedRouteDocsConfig): RouteCatalog
             auth,
             declared: formatPageRendering(page.declared),
             rendering: description?.rendering ?? formatPageRendering(page.parsed),
-            indexable: indexable ? 'Yes' : 'No',
+            indexable: ROUTE_INDEXABLE_LABELS[normalizeRouteIndexable(raw)],
             description: description?.summary ?? page.sourcePath,
         };
     });

@@ -45,6 +45,19 @@ describe('buildRouteCatalog', () => {
         };
         expect(json.locales).toEqual(['en', 'de']);
     });
+
+    it('renders Per URL when resolveIndexable returns per-url', () => {
+        const config = fixtureConfig({ resolveIndexable: () => 'per-url' });
+        const catalog = buildRouteCatalog(config);
+        expect(catalog.appPages.every((row) => row.indexable === 'Per URL')).toBe(true);
+        expect(renderRoutesMarkdown(catalog, config)).toContain('Per URL');
+        expect(serializeRouteCatalog(catalog, config)).toContain('"indexable": "Per URL"');
+    });
+
+    it('still maps boolean false to No', () => {
+        const catalog = buildRouteCatalog(fixtureConfig({ resolveIndexable: () => false }));
+        expect(catalog.appPages.every((row) => row.indexable === 'No')).toBe(true);
+    });
 });
 
 describe('auditCatalog', () => {
