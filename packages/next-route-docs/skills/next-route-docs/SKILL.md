@@ -24,6 +24,8 @@ CLI: `kj-next-routes` from `@kristijorgji/next-route-docs`.
 
 Keep app-specific names, auth, SEO, and locale maps in the consumer config. Do not hardcode them in this package.
 
+`resolveIndexable` returns `yes` / `no` / `per-url` (or boolean). The catalog column prints Yes / No / Per URL.
+
 `viewerTitle` defaults to `Routes`. `locales` defaults to `[]` (no locale columns).
 
 ## Adapters

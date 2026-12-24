@@ -7,8 +7,20 @@ export type { AppPageCatalogRow, InfraCatalogRow, RouteCatalog } from './catalog
 export { renderRoutesHtml } from './catalog/render-html.js';
 export { serializeRouteCatalog } from './catalog/render-json.js';
 export { renderRoutesMarkdown } from './catalog/render-markdown.js';
-export { defineRouteDocsConfig, loadConfig, resolveRouteDocsConfig } from './config/index.js';
-export type { ResolvedRouteDocsConfig, RouteDescription, RouteDocsConfig } from './config/index.js';
+export {
+    defineRouteDocsConfig,
+    loadConfig,
+    resolveRouteDocsConfig,
+    ROUTE_INDEXABLE,
+    ROUTE_INDEXABLE_LABELS,
+    normalizeRouteIndexable,
+} from './config/index.js';
+export type {
+    ResolvedRouteDocsConfig,
+    RouteDescription,
+    RouteDocsConfig,
+    RouteIndexable,
+} from './config/index.js';
 export { discoverAppPages } from './discover/discover-app-pages.js';
 export { discoverInfraRoutes } from './discover/discover-infra-routes.js';
 export type { DiscoveredAppPage, DiscoveredInfraRoute, DiscoveredRoute } from './discover/types.js';
