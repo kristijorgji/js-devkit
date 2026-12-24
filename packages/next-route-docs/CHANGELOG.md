@@ -1,5 +1,11 @@
 # @kristijorgji/next-route-docs
 
+## 0.3.0
+
+### Minor Changes
+
+- [#382](https://github.com/kristijorgji/js-devkit/pull/382) [`ad59418`](https://github.com/kristijorgji/js-devkit/commit/ad594183f3dcd301c44e26884fdf78eeaf696cb0) Thanks [@kristijorgji](https://github.com/kristijorgji)! - Support a third Indexable catalog value (Per URL). Boolean true/false still maps to Yes/No.
+
 ## 0.2.1
 
 ### Patch Changes
