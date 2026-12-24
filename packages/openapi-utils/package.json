@@ -63,7 +63,7 @@
     }
   },
   "devDependencies": {
-    "@hono/swagger-ui": "^0.6.3",
+    "@hono/swagger-ui": "^0.6.4",
     "@hono/zod-openapi": "^1.6.5",
     "@types/node": "^26",
     "hono": "^5.0.4",
