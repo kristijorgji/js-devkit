@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "@kristijorgji/eslint-plugin": "workspace:^",
-    "ts-morph": "^28.0.0"
+    "ts-morph": "^29.0.1"
   },
   "peerDependencies": {
     "eslint": "^9 || ^10"
