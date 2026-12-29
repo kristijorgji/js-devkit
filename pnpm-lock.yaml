@@ -306,16 +306,16 @@ importers:
     devDependencies:
       '@hono/swagger-ui':
         specifier: ^0.6.5
-        version: 0.6.5(hono@5.0.5)
+        version: 0.6.5(hono@5.0.6)
       '@hono/zod-openapi':
         specifier: ^1.7.0
-        version: 1.7.0(hono@5.0.5)(zod@4.6.7)
+        version: 1.7.0(hono@5.0.6)(zod@4.6.7)
       '@types/node':
         specifier: ^26
         version: 26.6.12
       hono:
-        specifier: ^5.0.5
-        version: 5.0.5
+        specifier: ^5.0.6
+        version: 5.0.6
       typescript:
         specifier: ^5
         version: 5.9.3
@@ -2474,8 +2474,8 @@ packages:
   help-me@5.0.0:
     resolution: {integrity: sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==}
 
-  hono@5.0.5:
-    resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
+  hono@5.0.6:
+    resolution: {integrity: sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ==}
     engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
@@ -4306,21 +4306,21 @@ snapshots:
 
   '@formatjs/icu-skeleton-parser@2.1.13': {}
 
-  '@hono/swagger-ui@0.6.5(hono@5.0.5)':
+  '@hono/swagger-ui@0.6.5(hono@5.0.6)':
     dependencies:
-      hono: 5.0.5
+      hono: 5.0.6
 
-  '@hono/zod-openapi@1.7.0(hono@5.0.5)(zod@4.6.7)':
+  '@hono/zod-openapi@1.7.0(hono@5.0.6)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.3.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.3(hono@5.0.5)(zod@4.6.7)
-      hono: 5.0.5
+      '@hono/zod-validator': 0.9.3(hono@5.0.6)(zod@4.6.7)
+      hono: 5.0.6
       openapi3-ts: 4.6.3
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.3(hono@5.0.5)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.3(hono@5.0.6)(zod@4.6.7)':
     dependencies:
-      hono: 5.0.5
+      hono: 5.0.6
       zod: 4.6.7
 
   '@humanfs/core@0.19.2':
@@ -6008,7 +6008,7 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono@5.0.5: {}
+  hono@5.0.6: {}
 
   hookified@1.15.1: {}
 
